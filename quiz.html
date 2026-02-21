@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-box">
+
+    <!-- Question Progress -->
+    <p id="progress"></p>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <!-- Question -->
+    <h3 id="question"></h3>
+
+    <!-- Options -->
+    <div id="options"></div>
+
+    <!-- Timer -->
+    <p class="timer">
+        ⏱ Time Left: <span id="timer">20</span>s
+    </p>
+
+    <!-- Next Button -->
+    <button id="nextBtn" onclick="nextQuestion(); uiFeedback();" disabled>
+        Next Question
+    </button>
+
+</div>
+
+<audio id="hoverSound" src="click.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

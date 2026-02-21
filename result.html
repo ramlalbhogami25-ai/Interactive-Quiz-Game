@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-box">
+
+    <!-- Final Score -->
+    <h2 id="scoreText">Your Score</h2>
+
+    <!-- Pass / Fail Status -->
+    <h3 id="status"></h3>
+
+    <!-- High Score -->
+    <p id="highScoreDisplay"></p>
+
+    <hr>
+
+    <!-- Review Button -->
+<button onclick="toggleReview(); uiFeedback();">
+    📝 Show Answer Review
+</button>
+
+<!-- Review Box (Hidden by default) -->
+<div id="reviewBox" style="display: none;"></div>
+
+
+    <!-- Restart Button -->
+    <button onclick="restartQuiz(); uiFeedback();">
+        🔁 Restart Quiz
+    </button>
+
+</div>
+
+<audio id="hoverSound" src="click.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

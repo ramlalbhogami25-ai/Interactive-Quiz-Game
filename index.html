@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-box">
+
+        <button onclick="toggleTheme(); uiFeedback();">
+            🌙 Toggle Dark / Light Mode
+        </button>
+
+        <h2>🧠 Advanced Quiz</h2>
+        <p>⏱️ Har question ke liye 20 second</p>
+
+
+        <!-- High Score Display -->
+        <p id="highScoreText">🏆 High Score: 0</p>
+
+        <!-- Start Button -->
+        <button onclick="startQuiz(); uiFeedback();">
+            Start Quiz
+        </button>
+
+
+    </div>
+
+    <audio id="hoverSound" src="click.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
